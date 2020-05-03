@@ -1,7 +1,7 @@
 A table of the fields of the World Phonotactics Database, accessed on Zenodo at some point after the project became defunct.
 
-| Title | Description | Datatype | Datatype minimum | Datatype maximum |
-| --- | --- | --- | --- | --- |
+| Title | Description | Datatype |
+| --- | --- | --- |
 | Language |   | string |
 | Latitude |   | number(-90,90) |
 | Longitude |   | number(-180,180) |
